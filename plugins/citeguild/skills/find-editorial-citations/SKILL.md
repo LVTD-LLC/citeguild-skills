@@ -7,7 +7,7 @@ description: Use when finding CiteGuild member articles for drafts, research, ci
 
 Find sources that genuinely improve the user's work. Treat CiteGuild as a focused member corpus, not a replacement for a broad search engine.
 
-Membership is free and invitation-only. New members need an invitation from an existing member. An active account can search without payment or adding its own site; MCP OAuth or an API key is still required. Current service contract checked November 5, 2026: [connection instructions](https://citeguild.com/AGENTS.md) and [membership](https://citeguild.com/pricing).
+Membership is free and in early access. A user without an account can join the waitlist at https://citeguild.com/waitlist and gets a signup link by email; do not submit the form for them. An active account can search without payment or adding its own site; MCP OAuth or an API key is still required. Current service contract checked December 22, 2026: [connection instructions](https://citeguild.com/AGENTS.md) and [membership](https://citeguild.com/pricing).
 
 ## Workflow
 

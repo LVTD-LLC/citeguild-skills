@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-22
+
+### Fixed
+
+- Replace the retired invitation requirement with the current way to join: free early access through the waitlist at `https://citeguild.com/waitlist`, with a signup link sent by email. Tell agents not to submit the waitlist form for a user.
+- Release plugin metadata version 0.2.2 and validate that the README and skill point to the waitlist and no longer mention invitations. Existing installations and third-party copies are not automatically updated.
+
 ## 2026-11-05
 
 ### Fixed

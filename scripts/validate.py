@@ -74,7 +74,9 @@ def main() -> None:
 
     readme_text = (ROOT / "README.md").read_text(encoding="utf-8")
     for text in (skill_text, readme_text):
-        assert "Membership is free and invitation-only" in text
+        assert "Membership is free and in early access" in text
+        assert "https://citeguild.com/waitlist" in text
+        assert "invitation" not in text.lower()
         assert "https://citeguild.com/AGENTS.md" in text
         assert "https://citeguild.com/pricing" in text
         assert "https://citeguild.lvtd.dev" not in text
